@@ -242,6 +242,6 @@ fn main() {
 
     dbg!(arreglos_enteros);
 
-    let tupla = (1, 1.23445, true, arreglos_enteros);
+    let tupla = (numero_i32, flotante, es_mi_tipo_de_cafe, arreglos_enteros);
     dbg!(tupla);
 }

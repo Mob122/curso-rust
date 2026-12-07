@@ -1,6 +1,6 @@
 # Variables y Mutabilidad en Rust
 
-## Variables
+## 1. Variables
 
 Una variable es un nombre asignado a un valor que puede cambiar durante la ejecución de un programa. En Rust, las variables son inmutables por defecto, lo que significa que una vez que se les asigna un valor, no se puede cambiar.
 
@@ -11,16 +11,16 @@ Una variable es un nombre asignado a un valor que puede cambiar durante la ejecu
 
 - `{variable}` se utiliza para interpolar variables dentro de cadenas de texto.
 
-### *Variable Shadowing*
+### *1.1. Variable Shadowing*
 - la `variable shadowing` en español significa `sombra de variable`, permite declarar una nueva variable con el mismo nombre que una variable existente, ocultando la variable original.
 
-### *Variable Constante*
+### *1.2. Variable Constante*
 - `const` se utiliza para declarar una variable constante, cuyo valor no puede cambiar durante la ejecución del programa y debe ser conocido en tiempo de compilación.
 
-### *Alias del Tipo de Variable*
+## 2. Alias del Tipo de Variable
 - `type` se utiliza para crear un alias de tipo, lo que permite dar un nombre más significativo a un tipo de dato existente.
 
-### *Directiva de Compilación*
+## 3. Directiva de Compilación
 - Anotación que añadimos al código para que el compilador realice ciertas acciones específicas durante la compilación.
 - Se coloca `#!` para aplicarse a todo el archivo, o `#` si solo se aplica a la línea siguiente.
 
