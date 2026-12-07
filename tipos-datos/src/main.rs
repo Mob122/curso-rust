@@ -203,4 +203,45 @@ fn main() {
     // for color in colores {
     //     println!("Color: {}", color);
     // }
+
+    /*
+    Declara una variable i32 con el valor 1337.
+    Usa el guion bajo para añadir un separador visual entre los números.
+
+    Convierte la variable i32 a un entero i16 y asigna el resultado a una variable aparte.
+
+    Declara un valor de punto flotante de tu elección.
+    Imprime el número con tres dígitos de precisión.
+
+    Declara una variable 'with_milk' con valor booleano.
+    Declara una variable 'with_sugar' con valor booleano.
+
+    Declara una variable 'is_my_type_of_coffee'. Debe establecerse en verdadero si el café lleva leche y azúcar.
+
+    Declara una variable 'is_acceptable_coffee'. Debe establecerse en verdadero si el café lleva leche o azúcar.
+
+    Declara un array con cuatro enteros i8 de tu elección.
+    Imprime el array en su representación de depuración.
+
+    Declara una tupla que contenga el entero, el número decimal, un valor booleano y el array que declaraste previamente.
+    Imprime la tupla en su representación de depuración.
+    */
+    let numero_i32: i32 = 1_337;
+    let numero_16 = numero_i32 as i16;
+
+    let flotante: f64 = 3.1254667565463454232345;
+    println!("{:.3}", flotante);
+
+    let con_leche: bool = true;
+    let con_azucar: bool = false;
+
+    let es_mi_tipo_de_cafe: bool = con_leche && con_azucar;
+    let es_cafe_aceptable: bool = con_leche || con_azucar;
+
+    let arreglos_enteros: [i32; 4] = [1, 2, 3, 4];
+
+    dbg!(arreglos_enteros);
+
+    let tupla = (1, 1.23445, true, arreglos_enteros);
+    dbg!(tupla);
 }
