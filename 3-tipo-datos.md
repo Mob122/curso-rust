@@ -93,7 +93,7 @@ Los operadores lógicos permiten combinar expresiones booleanas y devolver un va
 - `&&` : AND lógico (devuelve `true` si ambas expresiones son verdaderas).
 - `||` : OR lógico (devuelve `true` si al menos una de las expresiones es verdadera).
 
-## 9. Arreglos
+## 8. Arreglos
 
 Un arreglo es una colección de elementos del mismo tipo, almacenados en memoria de forma contigua. En Rust, los arreglos tienen un tamaño fijo que se define en tiempo de compilación.
 
@@ -103,7 +103,7 @@ Para declarar un arreglo, se utiliza la siguiente sintaxis:
 let arreglo: [tipo_de_dato; tamaño] = [valor1, valor2, valor3, ...];
 ```
 
-## 10. Tuplas
+## 9. Tuplas
 
 Una tupla es una colección de elementos de diferentes tipos, almacenados en memoria de forma contigua. A diferencia de los arreglos, las tuplas pueden contener elementos de distintos tipos y su tamaño también se define en tiempo de compilación.
 
@@ -127,19 +127,19 @@ let saludo = tupla.1; // Accede al segundo elemento ("Hola")
 let pi = tupla.2; // Accede al tercer elemento (3.14)
 ```
 
-## 11. Rango
+## 10. Rango
 
 Un rango es un tipo de dato que representa un conjunto de valores consecutivos. En Rust, los rangos se pueden crear utilizando la sintaxis `inicio..fin` o `inicio..=fin`, donde `inicio` es el valor inicial y `fin` es el valor final del rango. La diferencia entre `..` y `..=` es que el primero excluye el valor final, mientras que el segundo lo incluye.
 
-## 12. Trait (En español, "Rasgos")
+## 11. Trait (En español, "Rasgos")
 
 Un trait es una colección de métodos que definen un comportamiento común para diferentes tipos de datos. Los traits permiten la programación orientada a interfaces y facilitan la reutilización de código.
 
-### *10.1. Display Trait*
+### *11.1. Display Trait*
 
 El trait `Display` permite formatear un tipo de dato para su presentación en la consola. Para implementar el trait `Display`, se debe definir el método `fmt` que especifica cómo se debe formatear el tipo de dato.
 
-### *10.2. Debug Trait*
+### *11.2. Debug Trait*
 
 El trait `Debug` permite imprimir un tipo de dato en la consola para fines de depuración. Para implementar el trait `Debug`.
 
@@ -157,7 +157,7 @@ El trait `Debug` permite imprimir un tipo de dato en la consola para fines de de
     dbg!(numero); // Imprime: [src/main.rs:10] numero = 42
     ```
 
-## 13. Tips
+## 12. Tips
 
 - Se pueden agregar `_` al final de los números para mejorar la legibilidad, por ejemplo: `let numero = 1_000_000;` es lo mismo que `let numero = 1000000;`.
 
