@@ -113,7 +113,7 @@ fn cuenta_atras(segundos: i32) {
 }
 ```
 
-## 4. Debugging
+## 5. Debugging
 
 Debugging (en español depuración) es el proceso de identificar y corregir errores en un programa. Rust proporciona herramientas integradas para facilitar la depuración, como el uso de `println!` para imprimir valores y el uso de `dbg!` para inspeccionar variables.
 
