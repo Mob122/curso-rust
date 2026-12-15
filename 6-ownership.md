@@ -22,3 +22,11 @@ Las referencias son punteros que permiten acceder a los datos almacenados en la 
 ## 2. Scope (En español, Alcance)
 
 El alcance se refiere al contexto en el que una variable es válida y accesible. En Rust, las variables tienen un alcance determinado por el bloque de código en el que se declaran. Cuando una variable sale del alcance, su memoria se libera automáticamente.
+
+## 3. Trait (En español, "Rasgos")
+
+Un trait es una colección de métodos que definen un comportamiento común para diferentes tipos de datos. Los traits permiten la programación orientada a interfaces y facilitan la reutilización de código.
+
+### *3.1. Copy Trait*
+
+Un trait `Copy` permite que un tipo de dato sea copiado en lugar de movido. Los tipos que implementan el trait `Copy` pueden ser duplicados sin transferir la propiedad, lo que significa que se puede usar la variable original después de la copia.
