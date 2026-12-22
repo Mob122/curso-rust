@@ -97,6 +97,29 @@ fn main() {
     ¿Cómo podemos seguir teniendo acceso al `String` dentro de la función `main`?
     Imprime el `String` (que ahora estará vacío).
     */
+
+    let es_concierto = true;
+    let es_evento = es_concierto;
+
+    // No va a transferir porque esta haciendo una copia gracias al Trait Copy para variables estaticas (stack), es decir, son variables independientes.
+    println!("El concierto es {}", es_concierto);
+    println!("El evento es {}", es_evento);
+
+    let sushi = "Salmon";
+    let cena = sushi;
+
+    // No hay transferencia porque también para los tipos de referencia se hace una copia gracias al Trait Copy.
+    println!("Sushi es {}", sushi);
+    println!("La cena es {}", cena);
+
+    let sushi = String::from("Salmon");
+    // let cena = sushi;
+
+    // Si hay tranferencia porque una variable dinámica no tiene el Trait Copy, por ende se transfiere a la otra variable.
+
+    // Lo que sucede es que cuando se llama a la función `comer_comida`, la propiedad del `String` "Salmon" se transfiere a la variable `comida` dentro de la función. Esto significa que después de llamar a `comer_comida`, la variable `sushi` ya no es válida y no se puede utilizar en el ámbito de la función `main`. La función `comer_comida` modifica el contenido del `String` al llamar al método `clear`, dejando el `String` vacío.
+    let comida: String = comer_comida(sushi);
+    println!("El valor de comida es: {}", comida);
 }
 
 // fn imprimir_mi_valor(valor: i32) {
@@ -120,3 +143,8 @@ fn main() {
 //     comida.push_str("Agregar Harina");
 //     comida
 // }
+
+fn comer_comida(mut comida: String) -> String {
+    comida.clear();
+    comida
+}

@@ -2,30 +2,30 @@
 
 ## 1. Tipos de Datos
 
-- `i8` : Entero con signo de 8 bits, que puede almacenar valores desde -128 hasta 127.
-- `u8` : Entero sin signo de 8 bits, que puede almacenar valores desde 0 hasta 255.
+- `i8`: Entero con signo de 8 bits, que puede almacenar valores desde -128 hasta 127.
+- `u8`: Entero sin signo de 8 bits, que puede almacenar valores desde 0 hasta 255.
 
-- `i16` : Entero con signo de 16 bits, que puede almacenar valores desde -32,768 hasta 32,767.
-- `u16` : Entero sin signo de 16 bits, que puede almacenar valores desde 0 hasta 65,535.
+- `i16`: Entero con signo de 16 bits, que puede almacenar valores desde -32,768 hasta 32,767.
+- `u16`: Entero sin signo de 16 bits, que puede almacenar valores desde 0 hasta 65,535.
 
-- `i32` : Entero con signo de 32 bits, que puede almacenar valores desde -2,147,483,648 hasta 2,147,483,647.
-- `u32` : Entero sin signo de 32 bits, que puede almacenar valores desde 0 hasta 4,294,967,295.
+- `i32`: Entero con signo de 32 bits, que puede almacenar valores desde -2,147,483,648 hasta 2,147,483,647.
+- `u32`: Entero sin signo de 32 bits, que puede almacenar valores desde 0 hasta 4,294,967,295.
 
-- `isize` : Entero con signo cuyo tamaño depende de la arquitectura del sistema (32 bits o 64 bits).
-- `usize` : Entero sin signo cuyo tamaño depende de la arquitectura del sistema (32 bits o 64 bits).
+- `isize`: Entero con signo cuyo tamaño depende de la arquitectura del sistema (32 bits o 64 bits).
+- `usize`: Entero sin signo cuyo tamaño depende de la arquitectura del sistema (32 bits o 64 bits).
 
-- `f32` : Número de punto flotante de 32 bits, que puede almacenar valores decimales con precisión simple.
-- `f64` : Número de punto flotante de 64 bits, que puede almacenar valores decimales con precisión doble (este es el tipo de dato por defecto para números decimales en Rust).
+- `f32`: Número de punto flotante de 32 bits, que puede almacenar valores decimales con precisión simple.
+- `f64`: Número de punto flotante de 64 bits, que puede almacenar valores decimales con precisión doble (este es el tipo de dato por defecto para números decimales en Rust).
 
-- `bool` : Tipo de dato booleano que puede almacenar los valores `true` o `false`.
+- `bool`: Tipo de dato booleano que puede almacenar los valores `true` o `false`.
 
-- `char` : Tipo de dato que representa un solo carácter Unicode, como 'a', '1', o '😊'.
+- `char`: Tipo de dato que representa un solo carácter Unicode, como 'a', '1', o '😊'.
 
-- `array` : Tipo de dato que representa una colección de elementos del mismo tipo, con un tamaño fijo definido en tiempo de compilación.
+- `array`: Tipo de dato que representa una colección de elementos del mismo tipo, con un tamaño fijo definido en tiempo de compilación.
 
-- `tuple` : Tipo de dato que representa una colección de elementos de diferentes tipos, con un tamaño fijo definido en tiempo de compilación.
+- `tuple`: Tipo de dato que representa una colección de elementos de diferentes tipos, con un tamaño fijo definido en tiempo de compilación.
 
-- `range` : Tipo de dato que representa un rango de valores, como `1..5` (que incluye los números 1, 2, 3 y 4).
+- `range`: Tipo de dato que representa un rango de valores, como `1..5` (que incluye los números 1, 2, 3 y 4).
 
 ## 2. Formas de Declarar Variables con Tipos de Datos
 
