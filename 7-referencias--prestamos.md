@@ -1,4 +1,4 @@
-# References y Borrowing (En español, Referencias y Préstamos)
+# References y Borrowing en Rust (En español, Referencias y Préstamos)
 
 Las referencias y el préstamo son conceptos fundamentales en Rust que permiten acceder a los datos sin transferir la propiedad. Cuando se presta una variable, se crea una referencia a ella, lo que permite que otras partes del código accedan a los datos sin tomar posesión de ellos.
 
