@@ -76,7 +76,7 @@ Para crear una referencia a una variable, se utiliza el operador `&`. Las refere
 
 El operador de desreferenciación (`*`) se utiliza para acceder al valor al que apunta una referencia. Cuando se tiene una referencia a un valor, se puede utilizar el operador de desreferenciación para obtener el valor original y trabajar con él directamente.
 
-## 10. Tips
+## 9. Tips
 
 - Los parametros de las funciones para tipos que implementan el trait `Copy` se pasan por valor, mientras que los parametros para tipos que no implementan el trait `Copy` se pasan por referencia, porque de lo contrario se movería la propiedad del valor y no se podría usar después de la llamada a la función.
 

@@ -54,7 +54,7 @@ fn dividir(a: i32, b: i32) -> i32 {
 }
 ```
 
-##  5. Tips
+## 4. Tips
 
 - `unit` es un tipo especial en Rust que representa la ausencia de un valor. Se utiliza como el tipo de retorno de funciones que no devuelven ningún valor. Se denota con `()` y se puede utilizar para indicar que una función no tiene un valor de retorno significativo.
 
