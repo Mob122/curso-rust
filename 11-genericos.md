@@ -41,6 +41,17 @@ struct Punto<T> {
 }
 ```
 
+## 5. Enums Genéricos
+
+Los enums también pueden ser genéricos. Por ejemplo:
+
+```rust
+enum Resultado<T, E> {
+    Ok(T),
+    Err(E),
+}
+```
+
 ## 6. Tips
 
 - Monomorfización: Rust genera una versión específica de la función genérica para cada tipo de dato que se utiliza, lo que puede aumentar el tamaño del binario si se usan muchos tipos diferentes.
