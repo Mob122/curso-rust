@@ -236,6 +236,32 @@
 //     println!("La leche es baja en grasa con un porcentaje de {}", porcentaje);
 // }
 
+#[derive(Debug)]
+enum Nivel {
+    Oro,
+    Plata,
+    Bronce,
+}
+
+#[derive(Debug)]
+enum Suscripcion {
+    Libre,
+    Basico(f64, u32), // (precio mensual, cantidad meses).
+    Premium {
+        nivel: Nivel
+    }
+}
+
+impl Suscripcion {
+    fn resumen(self) {
+        match self {
+            Suscripcion::Libre => println!("Suscripcion libre tiene un acceso limitado al sitio"),
+            Suscripcion::Basico(precio_mensual, cantidad_meses) => println!("Tienes acceso limitado a las funciones premium del sitio por {precio_mensual} durante {cantidad_meses} meses"),
+            Suscripcion::Premium { nivel } => println!("Tienes acceso completo a las funciones premium del sitio. Tu nivel es {nivel:?}")
+        }
+    }
+}
+
 fn main() {
     /*
     Define una enumeración `Tier` con tres variantes: `Gold`, `Silver` y `Platinum`. Deriva una implementación de `Debug` para la enumeración `Tier`.
@@ -258,4 +284,12 @@ fn main() {
 
     En la función `main`, crea 3 instancias de `Subscription`, cada una con una variante distinta. Invoca el método `summarize` en cada instancia.
     */
+
+    let libre = Suscripcion::Libre;
+    let basico = Suscripcion::Basico(30.0, 2);
+    let premium = Suscripcion::Premium { nivel: Nivel::Oro };
+
+    libre.resumen();
+    basico.resumen();
+    premium.resumen();
 }

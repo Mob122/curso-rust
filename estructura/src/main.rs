@@ -216,11 +216,45 @@
 //     let mi_estructura_vacia = Vacio;
 // }
 
+#[derive(Debug)]
+struct Vuelo {
+    origen: String,
+    destino: String,
+    precio: f64,
+    pasajeros: u32
+}
 
+impl Vuelo {
+    fn new(origen: String, destino: String, precio: f64, pasajeros: u32) -> Self {
+        Self {
+            origen,
+            destino, 
+            precio,
+            pasajeros
+        }
+    }
+
+    fn cambiar_destino(&mut self, nuevo_destino: String) -> &mut Self {
+        self.destino = nuevo_destino;
+        self
+    }
+
+    fn incrementar_precio(&mut self) -> &mut Self {
+        self.precio *= 1.2;
+        self
+    }
+
+    fn itinerario(&mut self) -> &mut Self {
+        println!("{} pasajero, $ {} : {} -> {}", self.pasajeros, self.precio, self.origen, self.destino);
+        self
+    }
+
+
+}
 
 fn main() {
     /*
-    Define una estructura `Flight` con los siguientes campos:
+    Define una estructura `Vuelo` con los siguientes campos:
     - un campo `origin` (String)
     - un campo `destination` (String)
     - un campo `price` (f64)
@@ -252,4 +286,10 @@ fn main() {
     nuevos valores de tipo `String` para los campos restantes, a fin de garantizar
     que la propiedad (ownership) no se transfiera. Asigna el nuevo `Flight` a una variable distinta.
     */
+
+    let mut lima_a_china = Vuelo::new(String::from("Lima"), String::from("Moscu"), 3000.0, 1);
+
+    lima_a_china.itinerario();
+
+    lima_a_china.cambiar_destino(String::from("China")).incrementar_precio().itinerario();
 }
