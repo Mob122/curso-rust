@@ -2,6 +2,8 @@
 
 Los genéricos son una forma de escribir código que puede trabajar con diferentes tipos de datos sin tener que repetir el mismo código para cada tipo.
 
+También un ***genérico es a un tipo*** lo que un ***parámetro es a un argumento***. Es un sustituto para un valor futuro.
+
 ## 1. Definición de Funciones Genéricas
 
 Las funciones genéricas se definen utilizando corchetes angulares `<>` para especificar los parámetros de tipo. Por ejemplo, la función `identidad` que se muestra a continuación es genérica y puede trabajar con cualquier tipo de dato:
