@@ -1,4 +1,4 @@
-# Enumeraciones Option y Result
+# Enumeraciones Option y Result en Rust
 
 En Rust, las enumeraciones `Option` y `Result` son tipos de datos que se utilizan para manejar valores que pueden estar presentes o ausentes, así como para manejar errores de manera segura.
 
