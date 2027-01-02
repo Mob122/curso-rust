@@ -151,3 +151,5 @@ if resultado_error.is_err() {
 - El uso de `match` es una forma segura de manejar los valores de `Option` y `Result`, permitiéndote manejar cada caso explícitamente.
 
 - Los `preludios` en Rust son un conjunto de tipos y funciones que se importan automáticamente en cada módulo. Esto incluye `Option` y `Result`, lo que significa que no necesitas importarlos explícitamente para usarlos.
+
+- `&'static` es un tiempo de vida que indica que la referencia es válida durante toda la duración del programa. Esto es útil para valores que no cambian y se almacenan en el binario del programa.

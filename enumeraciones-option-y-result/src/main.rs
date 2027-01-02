@@ -142,3 +142,40 @@
 //     println!("{}", resultado.is_ok()); // true si es Ok, false si es Err.
 //     println!("{}", resultado.is_err()); // true si es Err, false si es Ok.
 // }
+
+// fn operacion(bien_exitoso: bool) -> Result<&'static str, &'static str> {
+//     if bien_exitoso {
+//         Ok("Operación exitosa")
+//     } else {
+//         Err("Error")
+//     }
+// }
+
+// fn main() {
+//     let mi_resultado = operacion(true);
+
+//     let contenido = match mi_resultado {
+//         Ok(valor) => valor.to_string(),
+//         Err(mensaje_error) => mensaje_error.to_string(),
+//     };
+
+//     println!("{}", mi_resultado.unwrap());
+// }
+
+use std::vec;
+
+fn main() {
+    let mut salsas = vec![
+        String::from("Salsa de tomate"),
+        String::from("Salsa de queso"),
+        String::from("Salsa picante"),
+    ];
+
+    // if let Some(salsa) = salsas.pop() {
+    //     println!("La salsa seleccionada es: {}", salsa);
+    // }
+
+    while let Some(salsa) = salsas.pop() {
+        println!("La salsa seleccionada es: {}", salsa);
+    }
+}
